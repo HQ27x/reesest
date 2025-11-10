@@ -1,0 +1,7 @@
+selenium
+requests
+colorama
+fastapi
+uvicorn[standard]
+pydantic
+
